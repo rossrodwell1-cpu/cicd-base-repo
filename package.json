@@ -1,0 +1,14 @@
+{
+  "name": "cicd-base-repo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal app-and-test starter repo for CI/CD experiments",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
